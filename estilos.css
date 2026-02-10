@@ -1,0 +1,109 @@
+@font-face {
+    font-family: 'Caskaydia';
+    src: url('fonts/Caskaydia.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+* {
+    box-sizing: border-box;
+    font-family: 'Caskaydia', monospace;
+}
+
+body {
+    background: #0ad5dc;
+    margin: 0;
+    padding: 20px;
+
+}
+
+.contenidor {
+    background-color: aquamarine;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    left: 425px;
+    width: 511px;
+    min-height: 450px;
+    border-radius: 10px;
+
+}
+
+
+#equipos input {
+    padding: 8px;
+    margin: 5px;
+
+}
+
+#equipos button {
+    padding: 8px 16px;
+    cursor: pointer;
+}
+
+
+.contenedor {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+
+.equipo {
+    background: white;
+    padding: 20px;
+    width: 220px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,1);
+}
+
+
+.nombre {
+    margin-bottom: 10px;
+}
+
+
+.marcador {
+    font-size: 48px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+
+.botones button {
+    font-size: 18px;
+    padding: 8px 12px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+
+.jugadores {
+    margin-top: 10px;
+}
+
+.jugadores input {
+    padding: 6px;
+}
+
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    padding: 6px 10px;
+    background: #eee;
+    margin-top: 5px;
+    border-radius: 5px;
+}
+
+
+.eliminar {
+    background: none;
+    border: none;
+    cursor: pointer;
+}

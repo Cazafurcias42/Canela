@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilos.css">
+    <title>Contador para el Real Club Deportivo Canela</title>
+</head>
+<body>
+    <div class="contenidor">
+        <form action="" id="equipos">
+            <input type="text" id="local" placeholder="equipo local">
+            <input type="text" id="visitante" placeholder="equipo visitante">
+            <button type="submit" id="enter">Enter</button>
+        </form>
+
+        <div id="e1">
+            <h2 class="nombre">Local</h2>
+            <p id="p1">0</p>
+            <button data-equipo="1" data-suma="1">+1</button>
+            <button data-equipo="1" data-resta="1">-1</button>
+        </div>
+
+        <div>
+            <input type="text" id="jugadores1" placeholder="Jugadores">
+            <button id="enter1">Enter</button>
+        </div>
+        <div id="j1"></div>
+
+        <div id="e2">
+            <h2 class="nombre">Visitante</h2>
+            <p id="p2">0</p>
+            <button data-equipo="2" data-suma="1">+1</button>
+            <button data-equipo="2" data-resta="1">-1</button>
+        </div>
+
+        <div>
+            <input type="text" id="jugadores2" placeholder="Jugadores">
+            <button id="enter2">Enter</button>
+        </div>
+        <div id="j2"></div>
+
+        <button id="reset">Reset</button>
+
+        <script src="marcador.js"></script>
+    </div>
+</body>
+</html>
